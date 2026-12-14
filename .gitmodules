@@ -1,0 +1,3 @@
+[submodule "BootLoader"]
+	path = BootLoader
+	url = https://github.com/mrmeo142/BootLoader-ota
