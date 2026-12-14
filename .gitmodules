@@ -1,3 +1,6 @@
 [submodule "BootLoader"]
 	path = BootLoader
 	url = https://github.com/mrmeo142/BootLoader-ota
+[submodule "Main_app1"]
+	path = Main_app1
+	url = https://github.com/mrmeo142/appMainTest_STM
